@@ -1,0 +1,8 @@
+/* keep it simple */
+* { box-sizing: border-box; }
+html, body, #root { height: 100%; margin: 0; }
+body { font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto; background: #f3f4f6; color: #111827; }
+
+/* optional: anchor look */
+a { color: #1d4ed8; text-decoration: none; }
+a:hover { text-decoration: underline; }
